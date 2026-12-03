@@ -13,7 +13,7 @@ class Solution {
         max = sum/k;
         for(int i=k;i<nums.length;i++){
             sum += nums[i] - nums[i - k];
-            avg = (double)sum/k;
+            avg = sum/k;
             max = Math.max(max,avg);
         }
         return max;
